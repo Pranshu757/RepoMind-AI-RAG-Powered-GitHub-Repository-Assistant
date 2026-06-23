@@ -188,4 +188,4 @@ GET /repos
 
 **Pranshu Barasker**
 
-MCA | Full-Stack Developer | AI Enthusiast
+Software Developer | AI Enthusiast
